@@ -4,6 +4,12 @@ Dashboard interativo para análise dos preços de combustíveis no Brasil, desen
 
 O projeto utiliza Python, Pandas, SQL e PostgreSQL para realizar um processo de ETL, armazenar os dados e disponibilizar análises por meio de um dashboard interativo.
 
+## Principais achados
+
+- Estado com gasolina mais cara e mais barata: [UF] (R$ X) e [UF] (R$ Y), diferença de Z%.
+- Em [N] estados o etanol compensa (preço abaixo de 70% do da gasolina).
+- [O que os outliers revelam: postos fora do padrão, erros de digitação ou regiões remotas?]
+
 ## 🚀 Dashboard online
 
 **[Acessar o Monitor de Preços de Combustíveis](https://fuel-price-api-jwwestdryybjaiucuynz43.streamlit.app/)**
