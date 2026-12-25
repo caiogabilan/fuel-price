@@ -1,9 +1,19 @@
+import sys
+from pathlib import Path
+
+# Identifica a raiz do projeto
+ROOT_DIR = Path(__file__).resolve().parents[1]
+
+# Permite importar os módulos da pasta app
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 
 import streamlit as st
 import pandas as pd
 import plotly.express as px
 
 from app.database.connection import engine
+
 
 
 st.set_page_config(
