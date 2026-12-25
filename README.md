@@ -10,17 +10,17 @@ O projeto utiliza Python, Pandas, SQL e PostgreSQL para realizar um processo de 
 - **Competitividade do etanol:** em 6 estados o etanol apresentou preço inferior a 70% do preço da gasolina: MT (54,88%), SP (57,51%), MS (60,78%), GO (61,63%), PR (62,12%) e MG (63,58%).
 - **Análise de outliers:** foram identificados 320 registros atípicos (0,62% da base) pelo método IQR: 8 de etanol, 131 de gasolina e 181 de gasolina aditivada. Exemplos incluem preços elevados em Votuporanga/SP e Parintins/AM. Esses valores podem refletir particularidades regionais ou possíveis inconsistências cadastrais, não sendo necessariamente erros.
 
-## 🚀 Dashboard online
+## Dashboard online
 
 **[Acessar o Monitor de Preços de Combustíveis](https://fuel-price-api-jwwestdryybjaiucuynz43.streamlit.app/)**
 
-## 🎯 Objetivo do projeto
+## Objetivo do projeto
 
 Explorar dados públicos de preços de combustíveis para identificar diferenças regionais, acompanhar indicadores e analisar o comportamento dos preços.
 
 O projeto foi desenvolvido como parte do meu portfólio prático na área de Dados, com foco em análise, tratamento, armazenamento e visualização de informações.
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - **Python:** linguagem principal do projeto.
 - **Pandas:** manipulação e transformação dos dados.
@@ -32,7 +32,7 @@ O projeto foi desenvolvido como parte do meu portfólio prático na área de Dad
 - **Docker:** ambiente local do banco de dados.
 - **Neon:** hospedagem do PostgreSQL na nuvem.
 
-## 🔄 Pipeline ETL
+## Pipeline ETL
 
 O projeto implementa um fluxo de ETL (*Extract, Transform, Load*):
 
@@ -51,7 +51,7 @@ A base utilizada possui:
 
 Durante a validação, foram verificados campos obrigatórios, preços inválidos e registros duplicados.
 
-## 📊 Análises disponíveis
+## Análises disponíveis
 
 O dashboard apresenta:
 
@@ -140,13 +140,13 @@ docker compose up -d
 python -m streamlit run app/dashboard.py
 ```
 
-## 📚 Fonte dos dados
+## Fonte dos dados
 
 Os dados utilizados neste projeto são provenientes da **ANP — Agência Nacional do Petróleo, Gás Natural e Biocombustíveis**.
 
 Portal oficial: https://www.gov.br/anp/
 
-## 👨‍💻 Desenvolvido por
+## Desenvolvido por
 
 **Caio Gabilan Medina**
 
