@@ -6,9 +6,9 @@ O projeto utiliza Python, Pandas, SQL e PostgreSQL para realizar um processo de 
 
 ## Principais achados
 
-- Estado com gasolina mais cara e mais barata: [UF] (R$ X) e [UF] (R$ Y), diferença de Z%.
-- Em [N] estados o etanol compensa (preço abaixo de 70% do da gasolina).
-- [O que os outliers revelam: postos fora do padrão, erros de digitação ou regiões remotas?]
+- **Gasolina mais cara e mais barata:** Roraima (RR), com média de R$ 7,569, e Minas Gerais (MG), com média de R$ 6,284. A diferença entre as médias é de aproximadamente 20,45%.
+- **Competitividade do etanol:** em 6 estados o etanol apresentou preço inferior a 70% do preço da gasolina: MT (54,88%), SP (57,51%), MS (60,78%), GO (61,63%), PR (62,12%) e MG (63,58%).
+- **Análise de outliers:** foram identificados 320 registros atípicos (0,62% da base) pelo método IQR: 8 de etanol, 131 de gasolina e 181 de gasolina aditivada. Exemplos incluem preços elevados em Votuporanga/SP e Parintins/AM. Esses valores podem refletir particularidades regionais ou possíveis inconsistências cadastrais, não sendo necessariamente erros.
 
 ## 🚀 Dashboard online
 
